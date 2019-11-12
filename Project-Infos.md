@@ -14,7 +14,7 @@ Project Idea:
 
 Challenges:
 
-* Which Gui needed? (CLI, Swing or Webapp?
+* Which Gui needed? (CLI, Swing or Webapp?): Not an requirement. But UI helps to impress ;-)
 * Election of new Leader (init, creating a new Topic)
 * Election of new leader in case of failure
 * New Message from Topic Leader
