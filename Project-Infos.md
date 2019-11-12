@@ -26,7 +26,8 @@ Challenges:
 * Modify messages (through leader)
 * Delete message (through leader)
 * Modeling of classes Topic and Message (serializable)
-* Make Java Multicast reliable (using for example vector clocks)
+* Make Java Multicast reliable 
+* Ensure message causal ordering (using for example vector clocks)
 
 References:
 * https://www.baeldung.com/java-broadcast-multicast
