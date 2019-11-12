@@ -26,4 +26,7 @@ Challenges:
 * Modify messages (through leader)
 * Delete message (through leader)
 * Modeling of classes Topic and Message (serializable)
+* Make Java Multicast reliable
 
+References:
+https://www.baeldung.com/java-broadcast-multicast
