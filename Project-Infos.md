@@ -29,4 +29,5 @@ Challenges:
 * Make Java Multicast reliable
 
 References:
-https://www.baeldung.com/java-broadcast-multicast
+* https://www.baeldung.com/java-broadcast-multicast
+* https://github.com/matteotiziano/multicast-chat
