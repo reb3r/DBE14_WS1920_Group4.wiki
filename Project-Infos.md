@@ -10,3 +10,20 @@ Project Idea:
 * There should be snapshots for the consistency of the state (?)
 * Programming language is Java
 * The network should be able to be spread over a physical network. Do not let run the client (JVMs) on the same machine.
+
+
+Challenges:
+
+* Which Gui needed? (CLI, Swing or Webapp?
+* Election of new Leader (init, creating a new Topic)
+* Election of new leader in case of failure
+* New Message from Topic Leader
+* New Message from any Client (subcribed a topic)
+* Distribution of Message from Leader to Subcribers
+* Subscribe to Topic
+* Unsubscribe to Topic
+* Deletion of topic (through leader)
+* Modify messages (through leader)
+* Delete message (through leader)
+* Modeling of classes Topic and Message (serializable)
+
